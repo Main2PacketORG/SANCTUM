@@ -2,7 +2,7 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c1ek52b3le2bs"
+uid="uid://dck4756em88q8"
 path="res://.godot/imported/diffuse.jpg-d8e17a941e00ab03765475287f09408f.ctex"
 metadata={
 "vram_texture": false
@@ -39,5 +39,5 @@ process/premult_alpha=false
 process/normal_map_invert_y=false
 process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
-process/size_limit=512
+process/size_limit=0
 detect_3d/compress_to=1
