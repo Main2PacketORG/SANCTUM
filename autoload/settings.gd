@@ -18,6 +18,8 @@ const DEFAULT_TEXTURE := "alta"
 const DEFAULT_VSYNC := true
 const DEFAULT_FPS := 240
 const DEFAULT_SENS := 1.0
+const DEFAULT_FULLSCREEN := false
+const WINDOWED_SIZE := Vector2i(1600, 900)
 
 ## Per-preset render configuration. `render_scale` is applied here; the rest is
 ## read by main.gd (`_apply_graphics_settings`) via `quality_settings()`.
@@ -74,6 +76,7 @@ var texture_quality: String = DEFAULT_QUALITY
 var vsync_enabled: bool = DEFAULT_VSYNC
 var fps_limit: int = DEFAULT_FPS
 var mouse_sensitivity: float = DEFAULT_SENS
+var fullscreen_enabled: bool = DEFAULT_FULLSCREEN
 
 
 func _ready() -> void:
@@ -104,6 +107,7 @@ func load_settings() -> void:
 	fps_limit = fps
 	var sens: float = float(cfg.get_value(CONFIG_SECTION, "sensibilidade", DEFAULT_SENS))
 	mouse_sensitivity = clampf(sens, SENS_OPTIONS[0], SENS_OPTIONS[SENS_OPTIONS.size() - 1])
+	fullscreen_enabled = bool(cfg.get_value(CONFIG_SECTION, "tela_cheia", DEFAULT_FULLSCREEN))
 
 
 func save_settings() -> void:
@@ -113,6 +117,7 @@ func save_settings() -> void:
 	cfg.set_value(CONFIG_SECTION, "vsync", vsync_enabled)
 	cfg.set_value(CONFIG_SECTION, "limite_fps", fps_limit)
 	cfg.set_value(CONFIG_SECTION, "sensibilidade", mouse_sensitivity)
+	cfg.set_value(CONFIG_SECTION, "tela_cheia", fullscreen_enabled)
 	var err := cfg.save(CONFIG_PATH)
 	if err != OK:
 		push_warning("Settings: não foi possível salvar %s (erro %d)" % [CONFIG_PATH, err])
@@ -169,10 +174,44 @@ func set_mouse_sensitivity(value: float) -> void:
 	settings_changed.emit()
 
 
+func set_fullscreen(on: bool) -> void:
+	fullscreen_enabled = on
+	apply_fullscreen()
+	save_settings()
+	settings_changed.emit()
+
+
 func apply_all() -> void:
 	apply_vsync()
 	apply_fps()
+	apply_fullscreen()
 	apply_quality_preset()
+
+
+func apply_fullscreen() -> void:
+	if DisplayServer.get_name() == "headless":
+		return
+	var current: DisplayServer.WindowMode = DisplayServer.window_get_mode()
+	if fullscreen_enabled:
+		if current != DisplayServer.WINDOW_MODE_FULLSCREEN:
+			DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_FULLSCREEN)
+		return
+	var was_fullscreen: bool = current == DisplayServer.WINDOW_MODE_FULLSCREEN or current == DisplayServer.WINDOW_MODE_EXCLUSIVE_FULLSCREEN
+	if current != DisplayServer.WINDOW_MODE_WINDOWED:
+		DisplayServer.window_set_mode(DisplayServer.WINDOW_MODE_WINDOWED)
+	if was_fullscreen:
+		_restore_windowed_geometry()
+
+
+func _restore_windowed_geometry() -> void:
+	var screen: int = DisplayServer.window_get_current_screen()
+	var usable: Rect2i = DisplayServer.screen_get_usable_rect(screen)
+	var target: Vector2i = WINDOWED_SIZE
+	if usable.size.x > 0 and usable.size.y > 0:
+		target = Vector2i(mini(target.x, usable.size.x), mini(target.y, usable.size.y))
+	DisplayServer.window_set_size(target)
+	if usable.size.x > 0 and usable.size.y > 0:
+		DisplayServer.window_set_position(usable.position + (usable.size - target) / 2)
 
 
 func apply_vsync() -> void:

@@ -23,7 +23,7 @@ const COL_RED_SOFT := Color(0.86, 0.36, 0.3)
 const COL_LINE := Color(0.32, 0.088, 0.076, 0.62)
 const COL_TEXT_SOFT := Color(0.8, 0.78, 0.74)
 const COL_TEXT_MUTE := Color(0.55, 0.55, 0.56)
-const MENU_BG_TEX := ""
+const MENU_BG_TEX := "res://assets/ui/menu_bg.png"
 const JSCARE_TEX := "res://assets/ui/death_jumpscare.png"
 const JSCARE_HOLD := 1.55
 const JSCARE_FADE := 0.35
@@ -101,6 +101,7 @@ var _modal: String = ""
 var settings_center: CenterContainer
 var settings_panel: PanelContainer
 var _lbl_quality: Label
+var _lbl_fullscreen: Label
 var _lbl_vsync: Label
 var _lbl_fps: Label
 var _lbl_sens: Label
@@ -940,6 +941,11 @@ func _build_settings() -> void:
 	_set_first_focus = r_qual["prev"]
 	col_l.add_child(_h_line(true))
 
+	var r_full := _make_cycle_row("TELA CHEIA", "Modo de exibição: janela ou tela cheia", func(): _cycle_fullscreen(), func(): _cycle_fullscreen())
+	col_l.add_child(r_full["row"])
+	_lbl_fullscreen = r_full["value"]
+	col_l.add_child(_h_line(true))
+
 	var r_vsync := _make_cycle_row("V-SYNC", "Sincronização vertical (evita rasgos de imagem)", func(): _cycle_vsync(), func(): _cycle_vsync())
 	col_l.add_child(r_vsync["row"])
 	_lbl_vsync = r_vsync["value"]
@@ -1011,13 +1017,14 @@ func _on_settings_changed() -> void:
 
 
 func _sync_settings_labels() -> void:
-	if _lbl_quality == null or _lbl_vsync == null or _lbl_fps == null or _lbl_sens == null:
+	if _lbl_quality == null or _lbl_fullscreen == null or _lbl_vsync == null or _lbl_fps == null or _lbl_sens == null:
 		return
 	var opts: Array[String] = Settings.QUALITY_OPTIONS
 	var qi: int = opts.find(Settings.quality_preset)
 	if qi < 0:
 		qi = opts.size() - 1
 	_lbl_quality.text = Settings.QUALITY_LABELS[qi]
+	_lbl_fullscreen.text = "Tela Cheia" if Settings.fullscreen_enabled else "Janela"
 	_lbl_vsync.text = "Ativado" if Settings.vsync_enabled else "Desativado"
 	_lbl_fps.text = str(Settings.fps_limit) + " FPS"
 	var s := "%.2f" % Settings.mouse_sensitivity
@@ -1041,6 +1048,11 @@ func _cycle_quality(step: int) -> void:
 	var i: int = wrapi(opts.find(Settings.quality_preset) + step, 0, opts.size())
 	Settings.set_quality_preset(opts[i])
 	_flash_value(_lbl_quality)
+
+
+func _cycle_fullscreen() -> void:
+	Settings.set_fullscreen(not Settings.fullscreen_enabled)
+	_flash_value(_lbl_fullscreen)
 
 
 func _cycle_vsync() -> void:

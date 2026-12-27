@@ -14,7 +14,11 @@ portão e sair do Nível 0** — antes que o que anda pelos corredores encontre 
 O SANCTUM foi **criado em 1 dia** com o modelo **DeepSeek V4.1 Flash 1214**, em **Godot 4.8
 (Forward+)**, usando GDScript tipado e nenhuma dependência externa além do próprio engine.
 
+![SANCTUM — menu principal](screenshots/menu.png)
+
 ![SANCTUM — gerador no Hall Leste](screenshots/gerador.png)
+
+![SANCTUM — corredor leste](screenshots/corredor_leste.png)
 
 ---
 
