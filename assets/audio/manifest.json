@@ -1,0 +1,261 @@
+[
+  {
+    "file": "amb_hospital.wav",
+    "seconds": 32,
+    "loop": true,
+    "peak": 0.3,
+    "description": "32 s seamless loop: low 50/100 Hz mains hum, ventilation noise, distant creaks, pipe groan and drips"
+  },
+  {
+    "file": "heartbeat.wav",
+    "seconds": 1.6,
+    "loop": true,
+    "peak": 0.85,
+    "description": "1.6 s seamless loop: two low lub-dub heartbeats (~75 bpm)"
+  },
+  {
+    "file": "footstep_1.wav",
+    "seconds": 0.24,
+    "loop": false,
+    "peak": 0.55,
+    "description": "Linoleum/concrete footstep variant 1: filtered-noise scuff + low heel thump"
+  },
+  {
+    "file": "footstep_2.wav",
+    "seconds": 0.27,
+    "loop": false,
+    "peak": 0.55,
+    "description": "Linoleum/concrete footstep variant 2: filtered-noise scuff + low heel thump"
+  },
+  {
+    "file": "footstep_3.wav",
+    "seconds": 0.22,
+    "loop": false,
+    "peak": 0.55,
+    "description": "Linoleum/concrete footstep variant 3: filtered-noise scuff + low heel thump"
+  },
+  {
+    "file": "footstep_4.wav",
+    "seconds": 0.29,
+    "loop": false,
+    "peak": 0.55,
+    "description": "Linoleum/concrete footstep variant 4: filtered-noise scuff + low heel thump"
+  },
+  {
+    "file": "footstep_5.wav",
+    "seconds": 0.25,
+    "loop": false,
+    "peak": 0.55,
+    "description": "Linoleum/concrete footstep variant 5: filtered-noise scuff + low heel thump"
+  },
+  {
+    "file": "footstep_6.wav",
+    "seconds": 0.31,
+    "loop": false,
+    "peak": 0.55,
+    "description": "Linoleum/concrete footstep variant 6: filtered-noise scuff + low heel thump"
+  },
+  {
+    "file": "enemy_step_1.wav",
+    "seconds": 0.31,
+    "loop": false,
+    "peak": 0.7,
+    "description": "Heavy enemy boot thud variant 1 with low body noise and slight leather/floor creak"
+  },
+  {
+    "file": "enemy_step_2.wav",
+    "seconds": 0.35,
+    "loop": false,
+    "peak": 0.7,
+    "description": "Heavy enemy boot thud variant 2 with low body noise and slight leather/floor creak"
+  },
+  {
+    "file": "enemy_step_3.wav",
+    "seconds": 0.27,
+    "loop": false,
+    "peak": 0.7,
+    "description": "Heavy enemy boot thud variant 3 with low body noise and slight leather/floor creak"
+  },
+  {
+    "file": "flashlight_click.wav",
+    "seconds": 0.07,
+    "loop": false,
+    "peak": 0.6,
+    "description": "Sharp flashlight switch click with tiny metallic spring ping"
+  },
+  {
+    "file": "door_open.wav",
+    "seconds": 1,
+    "loop": false,
+    "peak": 0.55,
+    "description": "1.0 s slow creaking door hinge: wobbly stick-slip saw through narrow resonators"
+  },
+  {
+    "file": "door_close.wav",
+    "seconds": 0.45,
+    "loop": false,
+    "peak": 0.7,
+    "description": "0.45 s heavy door thud plus latch click and short room tail"
+  },
+  {
+    "file": "door_locked.wav",
+    "seconds": 0.45,
+    "loop": false,
+    "peak": 0.6,
+    "description": "0.45 s locked door handle rattle: three metallic knocks and jiggle"
+  },
+  {
+    "file": "locker_open.wav",
+    "seconds": 0.65,
+    "loop": false,
+    "peak": 0.6,
+    "description": "0.65 s metal locker squeak followed by latching clank"
+  },
+  {
+    "file": "locker_close.wav",
+    "seconds": 0.4,
+    "loop": false,
+    "peak": 0.65,
+    "description": "0.40 s thin sheet-metal locker clang with inharmonic ring"
+  },
+  {
+    "file": "padlock_open.wav",
+    "seconds": 0.55,
+    "loop": false,
+    "peak": 0.7,
+    "description": "0.55 s padlock clack followed by a short chain rattle"
+  },
+  {
+    "file": "pickup.wav",
+    "seconds": 0.25,
+    "loop": false,
+    "peak": 0.5,
+    "description": "0.25 s soft item pickup: cloth rustle with a subtle warm tone"
+  },
+  {
+    "file": "key_jingle.wav",
+    "seconds": 0.45,
+    "loop": false,
+    "peak": 0.55,
+    "description": "0.45 s metallic key jingle: cluster of inharmonic high-frequency clinks"
+  },
+  {
+    "file": "battery_pickup.wav",
+    "seconds": 0.3,
+    "loop": false,
+    "peak": 0.5,
+    "description": "0.30 s plastic battery click followed by a small two-note chime"
+  },
+  {
+    "file": "breaker.wav",
+    "seconds": 0.35,
+    "loop": false,
+    "peak": 0.75,
+    "description": "0.35 s heavy electrical breaker clunk with mechanical snap and short spark fizz"
+  },
+  {
+    "file": "generator_start.wav",
+    "seconds": 2.8,
+    "loop": false,
+    "peak": 0.7,
+    "description": "2.8 s generator spooling: starter whine, sputtering putter accelerating into a steady hum"
+  },
+  {
+    "file": "power_on.wav",
+    "seconds": 2,
+    "loop": false,
+    "peak": 0.65,
+    "description": "2.0 s electrical surge: relay clunk, rising hum, arc crackles and fluorescent buzz swell"
+  },
+  {
+    "file": "electric_buzz.wav",
+    "seconds": 2,
+    "loop": true,
+    "peak": 0.3,
+    "description": "2.0 s seamless loop: fluorescent tube buzz at 120 Hz with flicker modulation and high hiss"
+  },
+  {
+    "file": "jumpscare.wav",
+    "seconds": 1.8,
+    "loop": false,
+    "peak": 0.98,
+    "description": "1.8 s LOUD death-scare: dissonant FM/saw screech stack, noise burst, sub boom and metallic ring-mod"
+  },
+  {
+    "file": "enemy_growl_1.wav",
+    "seconds": 1.55,
+    "loop": false,
+    "peak": 0.65,
+    "description": "Low guttural enemy growl variant 1: granular noise through wobbling formants with rough sub-oscillator"
+  },
+  {
+    "file": "enemy_growl_2.wav",
+    "seconds": 1.3,
+    "loop": false,
+    "peak": 0.65,
+    "description": "Low guttural enemy growl variant 2: granular noise through wobbling formants with rough sub-oscillator"
+  },
+  {
+    "file": "enemy_growl_3.wav",
+    "seconds": 1.95,
+    "loop": false,
+    "peak": 0.65,
+    "description": "Low guttural enemy growl variant 3: granular noise through wobbling formants with rough sub-oscillator"
+  },
+  {
+    "file": "enemy_scream.wav",
+    "seconds": 1.6,
+    "loop": false,
+    "peak": 0.85,
+    "description": "1.6 s distorted shriek/howl: FM saw stack with fast vibrato, formant scream and throat growl layer"
+  },
+  {
+    "file": "whisper_1.wav",
+    "seconds": 2.2,
+    "loop": false,
+    "peak": 0.35,
+    "description": "2.2 s eerie breathy whisper: syllable-shaped filtered noise with shifting vowel formants and sibilants"
+  },
+  {
+    "file": "drip.wav",
+    "seconds": 0.7,
+    "loop": false,
+    "peak": 0.4,
+    "description": "0.7 s water drip: rising resonant plop, second bubble, splash tick and ringing hallway tail"
+  },
+  {
+    "file": "ui_click.wav",
+    "seconds": 0.08,
+    "loop": false,
+    "peak": 0.4,
+    "description": "0.08 s soft UI click: rounded sine blip with a filtered noise tick"
+  },
+  {
+    "file": "ui_hover.wav",
+    "seconds": 0.05,
+    "loop": false,
+    "peak": 0.35,
+    "description": "0.05 s soft UI hover tick"
+  },
+  {
+    "file": "ui_start.wav",
+    "seconds": 1.6,
+    "loop": false,
+    "peak": 0.6,
+    "description": "1.6 s dark drone swell for pressing Play: detuned low cluster, FM growl and rising noise riser"
+  },
+  {
+    "file": "win_sting.wav",
+    "seconds": 2.5,
+    "loop": false,
+    "peak": 0.5,
+    "description": "2.5 s eerie relief pad: A minor chord dissolving into an open fifth + ninth with airy shimmer"
+  },
+  {
+    "file": "lose_sting.wav",
+    "seconds": 2.5,
+    "loop": false,
+    "peak": 0.75,
+    "description": "2.5 s dark low hit + descending dissonant brass-like cluster with sub drop and long tail"
+  }
+]

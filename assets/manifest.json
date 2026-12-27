@@ -1,0 +1,1357 @@
+{
+    "generated":  "2026-12-26",
+    "source":  "Poly Haven (https://polyhaven.com)",
+    "license":  "CC0 1.0 Universal (Public Domain Dedication)",
+    "texture_map_count":  36,
+    "texture_set_count":  9,
+    "model_asset_count":  23,
+    "model_file_count":  128,
+    "downloaded_total_bytes":  77874225,
+    "downloaded_total_mb":  74.27,
+    "notes":  [
+                  "green_chair_01 is not a Poly Haven asset; closest equivalent GreenChair_01 was downloaded instead.",
+                  "Extra relevant models downloaded: wheelchair_01, vintage_crutches_01, tool_cart, steel_frame_shelves_02.",
+                  "dirty_tiles and damaged_plaster were downloaded at 2k; all other textures at 1k.",
+                  "Character GLBs in assets/models/characters were pre-existing and left untouched."
+              ],
+    "entries":  [
+                    {
+                        "local_path":  "assets/textures/ceiling_interior/ao.jpg",
+                        "source_asset_id":  "ceiling_interior",
+                        "source_url":  "https://polyhaven.com/a/ceiling_interior",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  609183
+                    },
+                    {
+                        "local_path":  "assets/textures/ceiling_interior/diffuse.jpg",
+                        "source_asset_id":  "ceiling_interior",
+                        "source_url":  "https://polyhaven.com/a/ceiling_interior",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  641403
+                    },
+                    {
+                        "local_path":  "assets/textures/ceiling_interior/normal.jpg",
+                        "source_asset_id":  "ceiling_interior",
+                        "source_url":  "https://polyhaven.com/a/ceiling_interior",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  1263270
+                    },
+                    {
+                        "local_path":  "assets/textures/ceiling_interior/rough.jpg",
+                        "source_asset_id":  "ceiling_interior",
+                        "source_url":  "https://polyhaven.com/a/ceiling_interior",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  511310
+                    },
+                    {
+                        "local_path":  "assets/textures/concrete_floor_worn_001/ao.jpg",
+                        "source_asset_id":  "concrete_floor_worn_001",
+                        "source_url":  "https://polyhaven.com/a/concrete_floor_worn_001",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  124987
+                    },
+                    {
+                        "local_path":  "assets/textures/concrete_floor_worn_001/diffuse.jpg",
+                        "source_asset_id":  "concrete_floor_worn_001",
+                        "source_url":  "https://polyhaven.com/a/concrete_floor_worn_001",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  118806
+                    },
+                    {
+                        "local_path":  "assets/textures/concrete_floor_worn_001/normal.jpg",
+                        "source_asset_id":  "concrete_floor_worn_001",
+                        "source_url":  "https://polyhaven.com/a/concrete_floor_worn_001",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  110906
+                    },
+                    {
+                        "local_path":  "assets/textures/concrete_floor_worn_001/rough.jpg",
+                        "source_asset_id":  "concrete_floor_worn_001",
+                        "source_url":  "https://polyhaven.com/a/concrete_floor_worn_001",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  181942
+                    },
+                    {
+                        "local_path":  "assets/textures/corrugated_iron/ao.jpg",
+                        "source_asset_id":  "corrugated_iron",
+                        "source_url":  "https://polyhaven.com/a/corrugated_iron",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  226032
+                    },
+                    {
+                        "local_path":  "assets/textures/corrugated_iron/diffuse.jpg",
+                        "source_asset_id":  "corrugated_iron",
+                        "source_url":  "https://polyhaven.com/a/corrugated_iron",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  719557
+                    },
+                    {
+                        "local_path":  "assets/textures/corrugated_iron/normal.jpg",
+                        "source_asset_id":  "corrugated_iron",
+                        "source_url":  "https://polyhaven.com/a/corrugated_iron",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  755185
+                    },
+                    {
+                        "local_path":  "assets/textures/corrugated_iron/rough.jpg",
+                        "source_asset_id":  "corrugated_iron",
+                        "source_url":  "https://polyhaven.com/a/corrugated_iron",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  455677
+                    },
+                    {
+                        "local_path":  "assets/textures/damaged_plaster/ao.jpg",
+                        "source_asset_id":  "damaged_plaster",
+                        "source_url":  "https://polyhaven.com/a/damaged_plaster",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  1678731
+                    },
+                    {
+                        "local_path":  "assets/textures/damaged_plaster/diffuse.jpg",
+                        "source_asset_id":  "damaged_plaster",
+                        "source_url":  "https://polyhaven.com/a/damaged_plaster",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  3392885
+                    },
+                    {
+                        "local_path":  "assets/textures/damaged_plaster/normal.jpg",
+                        "source_asset_id":  "damaged_plaster",
+                        "source_url":  "https://polyhaven.com/a/damaged_plaster",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  3665302
+                    },
+                    {
+                        "local_path":  "assets/textures/damaged_plaster/rough.jpg",
+                        "source_asset_id":  "damaged_plaster",
+                        "source_url":  "https://polyhaven.com/a/damaged_plaster",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  1639547
+                    },
+                    {
+                        "local_path":  "assets/textures/decrepit_wallpaper/ao.jpg",
+                        "source_asset_id":  "decrepit_wallpaper",
+                        "source_url":  "https://polyhaven.com/a/decrepit_wallpaper",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  454453
+                    },
+                    {
+                        "local_path":  "assets/textures/decrepit_wallpaper/diffuse.jpg",
+                        "source_asset_id":  "decrepit_wallpaper",
+                        "source_url":  "https://polyhaven.com/a/decrepit_wallpaper",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  814172
+                    },
+                    {
+                        "local_path":  "assets/textures/decrepit_wallpaper/normal.jpg",
+                        "source_asset_id":  "decrepit_wallpaper",
+                        "source_url":  "https://polyhaven.com/a/decrepit_wallpaper",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  691701
+                    },
+                    {
+                        "local_path":  "assets/textures/decrepit_wallpaper/rough.jpg",
+                        "source_asset_id":  "decrepit_wallpaper",
+                        "source_url":  "https://polyhaven.com/a/decrepit_wallpaper",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  402582
+                    },
+                    {
+                        "local_path":  "assets/textures/dirty_concrete/ao.jpg",
+                        "source_asset_id":  "dirty_concrete",
+                        "source_url":  "https://polyhaven.com/a/dirty_concrete",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  244026
+                    },
+                    {
+                        "local_path":  "assets/textures/dirty_concrete/diffuse.jpg",
+                        "source_asset_id":  "dirty_concrete",
+                        "source_url":  "https://polyhaven.com/a/dirty_concrete",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  666452
+                    },
+                    {
+                        "local_path":  "assets/textures/dirty_concrete/normal.jpg",
+                        "source_asset_id":  "dirty_concrete",
+                        "source_url":  "https://polyhaven.com/a/dirty_concrete",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  350169
+                    },
+                    {
+                        "local_path":  "assets/textures/dirty_concrete/rough.jpg",
+                        "source_asset_id":  "dirty_concrete",
+                        "source_url":  "https://polyhaven.com/a/dirty_concrete",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  276785
+                    },
+                    {
+                        "local_path":  "assets/textures/dirty_tiles/ao.jpg",
+                        "source_asset_id":  "dirty_tiles",
+                        "source_url":  "https://polyhaven.com/a/dirty_tiles",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  1021945
+                    },
+                    {
+                        "local_path":  "assets/textures/dirty_tiles/diffuse.jpg",
+                        "source_asset_id":  "dirty_tiles",
+                        "source_url":  "https://polyhaven.com/a/dirty_tiles",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  2480535
+                    },
+                    {
+                        "local_path":  "assets/textures/dirty_tiles/normal.jpg",
+                        "source_asset_id":  "dirty_tiles",
+                        "source_url":  "https://polyhaven.com/a/dirty_tiles",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  2687646
+                    },
+                    {
+                        "local_path":  "assets/textures/dirty_tiles/rough.jpg",
+                        "source_asset_id":  "dirty_tiles",
+                        "source_url":  "https://polyhaven.com/a/dirty_tiles",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  2291811
+                    },
+                    {
+                        "local_path":  "assets/textures/green_metal_rust/ao.jpg",
+                        "source_asset_id":  "green_metal_rust",
+                        "source_url":  "https://polyhaven.com/a/green_metal_rust",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  354331
+                    },
+                    {
+                        "local_path":  "assets/textures/green_metal_rust/diffuse.jpg",
+                        "source_asset_id":  "green_metal_rust",
+                        "source_url":  "https://polyhaven.com/a/green_metal_rust",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  212088
+                    },
+                    {
+                        "local_path":  "assets/textures/green_metal_rust/normal.jpg",
+                        "source_asset_id":  "green_metal_rust",
+                        "source_url":  "https://polyhaven.com/a/green_metal_rust",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  121379
+                    },
+                    {
+                        "local_path":  "assets/textures/green_metal_rust/rough.jpg",
+                        "source_asset_id":  "green_metal_rust",
+                        "source_url":  "https://polyhaven.com/a/green_metal_rust",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  124360
+                    },
+                    {
+                        "local_path":  "assets/textures/grey_plaster/ao.jpg",
+                        "source_asset_id":  "grey_plaster",
+                        "source_url":  "https://polyhaven.com/a/grey_plaster",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  277829
+                    },
+                    {
+                        "local_path":  "assets/textures/grey_plaster/diffuse.jpg",
+                        "source_asset_id":  "grey_plaster",
+                        "source_url":  "https://polyhaven.com/a/grey_plaster",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  704079
+                    },
+                    {
+                        "local_path":  "assets/textures/grey_plaster/normal.jpg",
+                        "source_asset_id":  "grey_plaster",
+                        "source_url":  "https://polyhaven.com/a/grey_plaster",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  355288
+                    },
+                    {
+                        "local_path":  "assets/textures/grey_plaster/rough.jpg",
+                        "source_asset_id":  "grey_plaster",
+                        "source_url":  "https://polyhaven.com/a/grey_plaster",
+                        "license":  "CC0",
+                        "kind":  "texture",
+                        "bytes":  635335
+                    },
+                    {
+                        "local_path":  "assets/models/props/adjustable_wrench/adjustable_wrench.bin",
+                        "source_asset_id":  "adjustable_wrench",
+                        "source_url":  "https://polyhaven.com/a/adjustable_wrench",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  189556
+                    },
+                    {
+                        "local_path":  "assets/models/props/adjustable_wrench/adjustable_wrench_1k.gltf",
+                        "source_asset_id":  "adjustable_wrench",
+                        "source_url":  "https://polyhaven.com/a/adjustable_wrench",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  5659
+                    },
+                    {
+                        "local_path":  "assets/models/props/adjustable_wrench/textures/adjustable_wrench_arm_1k.jpg",
+                        "source_asset_id":  "adjustable_wrench",
+                        "source_url":  "https://polyhaven.com/a/adjustable_wrench",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  872289
+                    },
+                    {
+                        "local_path":  "assets/models/props/adjustable_wrench/textures/adjustable_wrench_diff_1k.jpg",
+                        "source_asset_id":  "adjustable_wrench",
+                        "source_url":  "https://polyhaven.com/a/adjustable_wrench",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  783317
+                    },
+                    {
+                        "local_path":  "assets/models/props/adjustable_wrench/textures/adjustable_wrench_nor_gl_1k.jpg",
+                        "source_asset_id":  "adjustable_wrench",
+                        "source_url":  "https://polyhaven.com/a/adjustable_wrench",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  791361
+                    },
+                    {
+                        "local_path":  "assets/models/props/caged_hanging_light/caged_hanging_light.bin",
+                        "source_asset_id":  "caged_hanging_light",
+                        "source_url":  "https://polyhaven.com/a/caged_hanging_light",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  711056
+                    },
+                    {
+                        "local_path":  "assets/models/props/caged_hanging_light/caged_hanging_light_1k.gltf",
+                        "source_asset_id":  "caged_hanging_light",
+                        "source_url":  "https://polyhaven.com/a/caged_hanging_light",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  3098
+                    },
+                    {
+                        "local_path":  "assets/models/props/caged_hanging_light/textures/caged_hanging_light_arm_1k.jpg",
+                        "source_asset_id":  "caged_hanging_light",
+                        "source_url":  "https://polyhaven.com/a/caged_hanging_light",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  958332
+                    },
+                    {
+                        "local_path":  "assets/models/props/caged_hanging_light/textures/caged_hanging_light_diff_1k.jpg",
+                        "source_asset_id":  "caged_hanging_light",
+                        "source_url":  "https://polyhaven.com/a/caged_hanging_light",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  606043
+                    },
+                    {
+                        "local_path":  "assets/models/props/caged_hanging_light/textures/caged_hanging_light_emissive_1k.jpg",
+                        "source_asset_id":  "caged_hanging_light",
+                        "source_url":  "https://polyhaven.com/a/caged_hanging_light",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  64111
+                    },
+                    {
+                        "local_path":  "assets/models/props/caged_hanging_light/textures/caged_hanging_light_nor_gl_1k.jpg",
+                        "source_asset_id":  "caged_hanging_light",
+                        "source_url":  "https://polyhaven.com/a/caged_hanging_light",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  723864
+                    },
+                    {
+                        "local_path":  "assets/models/props/cardboard_box_01/cardboard_box_01.bin",
+                        "source_asset_id":  "cardboard_box_01",
+                        "source_url":  "https://polyhaven.com/a/cardboard_box_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  381936
+                    },
+                    {
+                        "local_path":  "assets/models/props/cardboard_box_01/cardboard_box_01_1k.gltf",
+                        "source_asset_id":  "cardboard_box_01",
+                        "source_url":  "https://polyhaven.com/a/cardboard_box_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  2903
+                    },
+                    {
+                        "local_path":  "assets/models/props/cardboard_box_01/textures/cardboard_box_01_arm_1k.jpg",
+                        "source_asset_id":  "cardboard_box_01",
+                        "source_url":  "https://polyhaven.com/a/cardboard_box_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  398433
+                    },
+                    {
+                        "local_path":  "assets/models/props/cardboard_box_01/textures/cardboard_box_01_diff_1k.jpg",
+                        "source_asset_id":  "cardboard_box_01",
+                        "source_url":  "https://polyhaven.com/a/cardboard_box_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  567741
+                    },
+                    {
+                        "local_path":  "assets/models/props/cardboard_box_01/textures/cardboard_box_01_nor_gl_1k.jpg",
+                        "source_asset_id":  "cardboard_box_01",
+                        "source_url":  "https://polyhaven.com/a/cardboard_box_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  817424
+                    },
+                    {
+                        "local_path":  "assets/models/props/drawer_cabinet/drawer_cabinet.bin",
+                        "source_asset_id":  "drawer_cabinet",
+                        "source_url":  "https://polyhaven.com/a/drawer_cabinet",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  798852
+                    },
+                    {
+                        "local_path":  "assets/models/props/drawer_cabinet/drawer_cabinet_1k.gltf",
+                        "source_asset_id":  "drawer_cabinet",
+                        "source_url":  "https://polyhaven.com/a/drawer_cabinet",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  8031
+                    },
+                    {
+                        "local_path":  "assets/models/props/drawer_cabinet/textures/drawer_cabinet_arm_1k.jpg",
+                        "source_asset_id":  "drawer_cabinet",
+                        "source_url":  "https://polyhaven.com/a/drawer_cabinet",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  124942
+                    },
+                    {
+                        "local_path":  "assets/models/props/drawer_cabinet/textures/drawer_cabinet_diff_1k.jpg",
+                        "source_asset_id":  "drawer_cabinet",
+                        "source_url":  "https://polyhaven.com/a/drawer_cabinet",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  150011
+                    },
+                    {
+                        "local_path":  "assets/models/props/drawer_cabinet/textures/drawer_cabinet_nor_gl_1k.jpg",
+                        "source_asset_id":  "drawer_cabinet",
+                        "source_url":  "https://polyhaven.com/a/drawer_cabinet",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  61593
+                    },
+                    {
+                        "local_path":  "assets/models/props/GreenChair_01/GreenChair_01.bin",
+                        "source_asset_id":  "GreenChair_01",
+                        "source_url":  "https://polyhaven.com/a/GreenChair_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  119168
+                    },
+                    {
+                        "local_path":  "assets/models/props/GreenChair_01/GreenChair_01_1k.gltf",
+                        "source_asset_id":  "GreenChair_01",
+                        "source_url":  "https://polyhaven.com/a/GreenChair_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  2695
+                    },
+                    {
+                        "local_path":  "assets/models/props/GreenChair_01/textures/GreenChair_01_arm_1k.jpg",
+                        "source_asset_id":  "GreenChair_01",
+                        "source_url":  "https://polyhaven.com/a/GreenChair_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  140947
+                    },
+                    {
+                        "local_path":  "assets/models/props/GreenChair_01/textures/GreenChair_01_diff_1k.jpg",
+                        "source_asset_id":  "GreenChair_01",
+                        "source_url":  "https://polyhaven.com/a/GreenChair_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  131727
+                    },
+                    {
+                        "local_path":  "assets/models/props/GreenChair_01/textures/GreenChair_01_nor_gl_1k.jpg",
+                        "source_asset_id":  "GreenChair_01",
+                        "source_url":  "https://polyhaven.com/a/GreenChair_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  213507
+                    },
+                    {
+                        "local_path":  "assets/models/props/hanging_industrial_lamp/hanging_industrial_lamp.bin",
+                        "source_asset_id":  "hanging_industrial_lamp",
+                        "source_url":  "https://polyhaven.com/a/hanging_industrial_lamp",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  344252
+                    },
+                    {
+                        "local_path":  "assets/models/props/hanging_industrial_lamp/hanging_industrial_lamp_1k.gltf",
+                        "source_asset_id":  "hanging_industrial_lamp",
+                        "source_url":  "https://polyhaven.com/a/hanging_industrial_lamp",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  5436
+                    },
+                    {
+                        "local_path":  "assets/models/props/hanging_industrial_lamp/textures/hanging_industrial_lamp_arm_1k.jpg",
+                        "source_asset_id":  "hanging_industrial_lamp",
+                        "source_url":  "https://polyhaven.com/a/hanging_industrial_lamp",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  835394
+                    },
+                    {
+                        "local_path":  "assets/models/props/hanging_industrial_lamp/textures/hanging_industrial_lamp_diff_1k.jpg",
+                        "source_asset_id":  "hanging_industrial_lamp",
+                        "source_url":  "https://polyhaven.com/a/hanging_industrial_lamp",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  708934
+                    },
+                    {
+                        "local_path":  "assets/models/props/hanging_industrial_lamp/textures/hanging_industrial_lamp_emissive_1k.jpg",
+                        "source_asset_id":  "hanging_industrial_lamp",
+                        "source_url":  "https://polyhaven.com/a/hanging_industrial_lamp",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  40173
+                    },
+                    {
+                        "local_path":  "assets/models/props/hanging_industrial_lamp/textures/hanging_industrial_lamp_glass_nor_gl_1k.jpg",
+                        "source_asset_id":  "hanging_industrial_lamp",
+                        "source_url":  "https://polyhaven.com/a/hanging_industrial_lamp",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  555604
+                    },
+                    {
+                        "local_path":  "assets/models/props/hanging_industrial_lamp/textures/hanging_industrial_lamp_nor_gl_1k.jpg",
+                        "source_asset_id":  "hanging_industrial_lamp",
+                        "source_url":  "https://polyhaven.com/a/hanging_industrial_lamp",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  753861
+                    },
+                    {
+                        "local_path":  "assets/models/props/industrial_storage_cart/industrial_storage_cart.bin",
+                        "source_asset_id":  "industrial_storage_cart",
+                        "source_url":  "https://polyhaven.com/a/industrial_storage_cart",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  664580
+                    },
+                    {
+                        "local_path":  "assets/models/props/industrial_storage_cart/industrial_storage_cart_1k.gltf",
+                        "source_asset_id":  "industrial_storage_cart",
+                        "source_url":  "https://polyhaven.com/a/industrial_storage_cart",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  2878
+                    },
+                    {
+                        "local_path":  "assets/models/props/industrial_storage_cart/textures/industrial_storage_cart_arm_1k.jpg",
+                        "source_asset_id":  "industrial_storage_cart",
+                        "source_url":  "https://polyhaven.com/a/industrial_storage_cart",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  849352
+                    },
+                    {
+                        "local_path":  "assets/models/props/industrial_storage_cart/textures/industrial_storage_cart_diff_1k.jpg",
+                        "source_asset_id":  "industrial_storage_cart",
+                        "source_url":  "https://polyhaven.com/a/industrial_storage_cart",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  553691
+                    },
+                    {
+                        "local_path":  "assets/models/props/industrial_storage_cart/textures/industrial_storage_cart_nor_gl_1k.jpg",
+                        "source_asset_id":  "industrial_storage_cart",
+                        "source_url":  "https://polyhaven.com/a/industrial_storage_cart",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  567119
+                    },
+                    {
+                        "local_path":  "assets/models/props/korean_fire_extinguisher_01/korean_fire_extinguisher_01.bin",
+                        "source_asset_id":  "korean_fire_extinguisher_01",
+                        "source_url":  "https://polyhaven.com/a/korean_fire_extinguisher_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  279480
+                    },
+                    {
+                        "local_path":  "assets/models/props/korean_fire_extinguisher_01/korean_fire_extinguisher_01_1k.gltf",
+                        "source_asset_id":  "korean_fire_extinguisher_01",
+                        "source_url":  "https://polyhaven.com/a/korean_fire_extinguisher_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  7450
+                    },
+                    {
+                        "local_path":  "assets/models/props/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_body_arm_1k.jpg",
+                        "source_asset_id":  "korean_fire_extinguisher_01",
+                        "source_url":  "https://polyhaven.com/a/korean_fire_extinguisher_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  209865
+                    },
+                    {
+                        "local_path":  "assets/models/props/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_body_diff_1k.jpg",
+                        "source_asset_id":  "korean_fire_extinguisher_01",
+                        "source_url":  "https://polyhaven.com/a/korean_fire_extinguisher_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  127270
+                    },
+                    {
+                        "local_path":  "assets/models/props/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_body_nor_gl_1k.jpg",
+                        "source_asset_id":  "korean_fire_extinguisher_01",
+                        "source_url":  "https://polyhaven.com/a/korean_fire_extinguisher_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  95607
+                    },
+                    {
+                        "local_path":  "assets/models/props/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_glass_arm_1k.jpg",
+                        "source_asset_id":  "korean_fire_extinguisher_01",
+                        "source_url":  "https://polyhaven.com/a/korean_fire_extinguisher_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  61925
+                    },
+                    {
+                        "local_path":  "assets/models/props/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_glass_diff_1k.jpg",
+                        "source_asset_id":  "korean_fire_extinguisher_01",
+                        "source_url":  "https://polyhaven.com/a/korean_fire_extinguisher_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  150097
+                    },
+                    {
+                        "local_path":  "assets/models/props/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_glass_nor_gl_1k.jpg",
+                        "source_asset_id":  "korean_fire_extinguisher_01",
+                        "source_url":  "https://polyhaven.com/a/korean_fire_extinguisher_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  36344
+                    },
+                    {
+                        "local_path":  "assets/models/props/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_paper_arm_1k.jpg",
+                        "source_asset_id":  "korean_fire_extinguisher_01",
+                        "source_url":  "https://polyhaven.com/a/korean_fire_extinguisher_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  221117
+                    },
+                    {
+                        "local_path":  "assets/models/props/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_paper_diff_1k.jpg",
+                        "source_asset_id":  "korean_fire_extinguisher_01",
+                        "source_url":  "https://polyhaven.com/a/korean_fire_extinguisher_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  161849
+                    },
+                    {
+                        "local_path":  "assets/models/props/korean_fire_extinguisher_01/textures/korean_fire_extinguisher_01_paper_nor_gl_1k.jpg",
+                        "source_asset_id":  "korean_fire_extinguisher_01",
+                        "source_url":  "https://polyhaven.com/a/korean_fire_extinguisher_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  267306
+                    },
+                    {
+                        "local_path":  "assets/models/props/medical_box/medical_box.bin",
+                        "source_asset_id":  "medical_box",
+                        "source_url":  "https://polyhaven.com/a/medical_box",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  127972
+                    },
+                    {
+                        "local_path":  "assets/models/props/medical_box/medical_box_1k.gltf",
+                        "source_asset_id":  "medical_box",
+                        "source_url":  "https://polyhaven.com/a/medical_box",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  8820
+                    },
+                    {
+                        "local_path":  "assets/models/props/medical_box/textures/medical_box_arm_1k.jpg",
+                        "source_asset_id":  "medical_box",
+                        "source_url":  "https://polyhaven.com/a/medical_box",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  805882
+                    },
+                    {
+                        "local_path":  "assets/models/props/medical_box/textures/medical_box_diff_1k.jpg",
+                        "source_asset_id":  "medical_box",
+                        "source_url":  "https://polyhaven.com/a/medical_box",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  674432
+                    },
+                    {
+                        "local_path":  "assets/models/props/medical_box/textures/medical_box_nor_gl_1k.jpg",
+                        "source_asset_id":  "medical_box",
+                        "source_url":  "https://polyhaven.com/a/medical_box",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  358278
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_office_desk/metal_office_desk.bin",
+                        "source_asset_id":  "metal_office_desk",
+                        "source_url":  "https://polyhaven.com/a/metal_office_desk",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  229700
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_office_desk/metal_office_desk_1k.gltf",
+                        "source_asset_id":  "metal_office_desk",
+                        "source_url":  "https://polyhaven.com/a/metal_office_desk",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  13510
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_office_desk/textures/metal_office_desk_arm_1k.jpg",
+                        "source_asset_id":  "metal_office_desk",
+                        "source_url":  "https://polyhaven.com/a/metal_office_desk",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  721614
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_office_desk/textures/metal_office_desk_diff_1k.jpg",
+                        "source_asset_id":  "metal_office_desk",
+                        "source_url":  "https://polyhaven.com/a/metal_office_desk",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  470831
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_office_desk/textures/metal_office_desk_nor_gl_1k.jpg",
+                        "source_asset_id":  "metal_office_desk",
+                        "source_url":  "https://polyhaven.com/a/metal_office_desk",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  170875
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_stool_01/metal_stool_01.bin",
+                        "source_asset_id":  "metal_stool_01",
+                        "source_url":  "https://polyhaven.com/a/metal_stool_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  216340
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_stool_01/metal_stool_01_1k.gltf",
+                        "source_asset_id":  "metal_stool_01",
+                        "source_url":  "https://polyhaven.com/a/metal_stool_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  2790
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_stool_01/textures/metal_stool_01_arm_1k.jpg",
+                        "source_asset_id":  "metal_stool_01",
+                        "source_url":  "https://polyhaven.com/a/metal_stool_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  783046
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_stool_01/textures/metal_stool_01_diff_1k.jpg",
+                        "source_asset_id":  "metal_stool_01",
+                        "source_url":  "https://polyhaven.com/a/metal_stool_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  617390
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_stool_01/textures/metal_stool_01_nor_gl_1k.jpg",
+                        "source_asset_id":  "metal_stool_01",
+                        "source_url":  "https://polyhaven.com/a/metal_stool_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  667394
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_tool_chest/metal_tool_chest.bin",
+                        "source_asset_id":  "metal_tool_chest",
+                        "source_url":  "https://polyhaven.com/a/metal_tool_chest",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  434496
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_tool_chest/metal_tool_chest_1k.gltf",
+                        "source_asset_id":  "metal_tool_chest",
+                        "source_url":  "https://polyhaven.com/a/metal_tool_chest",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  12256
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_tool_chest/textures/metal_tool_chest_arm_1k.jpg",
+                        "source_asset_id":  "metal_tool_chest",
+                        "source_url":  "https://polyhaven.com/a/metal_tool_chest",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  755794
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_tool_chest/textures/metal_tool_chest_diff_1k.jpg",
+                        "source_asset_id":  "metal_tool_chest",
+                        "source_url":  "https://polyhaven.com/a/metal_tool_chest",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  552016
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_tool_chest/textures/metal_tool_chest_nor_gl_1k.jpg",
+                        "source_asset_id":  "metal_tool_chest",
+                        "source_url":  "https://polyhaven.com/a/metal_tool_chest",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  604781
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_toolbox/metal_toolbox.bin",
+                        "source_asset_id":  "metal_toolbox",
+                        "source_url":  "https://polyhaven.com/a/metal_toolbox",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  468892
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_toolbox/metal_toolbox_1k.gltf",
+                        "source_asset_id":  "metal_toolbox",
+                        "source_url":  "https://polyhaven.com/a/metal_toolbox",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  10717
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_toolbox/textures/metal_toolbox_arm_1k.jpg",
+                        "source_asset_id":  "metal_toolbox",
+                        "source_url":  "https://polyhaven.com/a/metal_toolbox",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  1033149
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_toolbox/textures/metal_toolbox_diff_1k.jpg",
+                        "source_asset_id":  "metal_toolbox",
+                        "source_url":  "https://polyhaven.com/a/metal_toolbox",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  661804
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_toolbox/textures/metal_toolbox_nor_gl_1k.jpg",
+                        "source_asset_id":  "metal_toolbox",
+                        "source_url":  "https://polyhaven.com/a/metal_toolbox",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  572273
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_trash_can/metal_trash_can.bin",
+                        "source_asset_id":  "metal_trash_can",
+                        "source_url":  "https://polyhaven.com/a/metal_trash_can",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  378288
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_trash_can/metal_trash_can_1k.gltf",
+                        "source_asset_id":  "metal_trash_can",
+                        "source_url":  "https://polyhaven.com/a/metal_trash_can",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  15481
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_trash_can/textures/metal_trash_can_arm_1k.jpg",
+                        "source_asset_id":  "metal_trash_can",
+                        "source_url":  "https://polyhaven.com/a/metal_trash_can",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  731776
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_trash_can/textures/metal_trash_can_diff_1k.jpg",
+                        "source_asset_id":  "metal_trash_can",
+                        "source_url":  "https://polyhaven.com/a/metal_trash_can",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  551939
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_trash_can/textures/metal_trash_can_nor_gl_1k.jpg",
+                        "source_asset_id":  "metal_trash_can",
+                        "source_url":  "https://polyhaven.com/a/metal_trash_can",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  842945
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_trash_can/textures/metal_trash_can_rust_arm_1k.jpg",
+                        "source_asset_id":  "metal_trash_can",
+                        "source_url":  "https://polyhaven.com/a/metal_trash_can",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  620549
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_trash_can/textures/metal_trash_can_rust_diff_1k.jpg",
+                        "source_asset_id":  "metal_trash_can",
+                        "source_url":  "https://polyhaven.com/a/metal_trash_can",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  768161
+                    },
+                    {
+                        "local_path":  "assets/models/props/metal_trash_can/textures/metal_trash_can_rust_nor_gl_1k.jpg",
+                        "source_asset_id":  "metal_trash_can",
+                        "source_url":  "https://polyhaven.com/a/metal_trash_can",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  1085844
+                    },
+                    {
+                        "local_path":  "assets/models/props/mounted_fluorescent_lights/mounted_fluorescent_lights.bin",
+                        "source_asset_id":  "mounted_fluorescent_lights",
+                        "source_url":  "https://polyhaven.com/a/mounted_fluorescent_lights",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  551720
+                    },
+                    {
+                        "local_path":  "assets/models/props/mounted_fluorescent_lights/mounted_fluorescent_lights_1k.gltf",
+                        "source_asset_id":  "mounted_fluorescent_lights",
+                        "source_url":  "https://polyhaven.com/a/mounted_fluorescent_lights",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  21071
+                    },
+                    {
+                        "local_path":  "assets/models/props/mounted_fluorescent_lights/textures/mounted_fluorescent_lights_arm_1k.jpg",
+                        "source_asset_id":  "mounted_fluorescent_lights",
+                        "source_url":  "https://polyhaven.com/a/mounted_fluorescent_lights",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  652812
+                    },
+                    {
+                        "local_path":  "assets/models/props/mounted_fluorescent_lights/textures/mounted_fluorescent_lights_diff_1k.jpg",
+                        "source_asset_id":  "mounted_fluorescent_lights",
+                        "source_url":  "https://polyhaven.com/a/mounted_fluorescent_lights",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  299833
+                    },
+                    {
+                        "local_path":  "assets/models/props/mounted_fluorescent_lights/textures/mounted_fluorescent_lights_emission_1k.jpg",
+                        "source_asset_id":  "mounted_fluorescent_lights",
+                        "source_url":  "https://polyhaven.com/a/mounted_fluorescent_lights",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  71330
+                    },
+                    {
+                        "local_path":  "assets/models/props/mounted_fluorescent_lights/textures/mounted_fluorescent_lights_nor_gl_1k.jpg",
+                        "source_asset_id":  "mounted_fluorescent_lights",
+                        "source_url":  "https://polyhaven.com/a/mounted_fluorescent_lights",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  267596
+                    },
+                    {
+                        "local_path":  "assets/models/props/old_bed_frame/old_bed_frame.bin",
+                        "source_asset_id":  "old_bed_frame",
+                        "source_url":  "https://polyhaven.com/a/old_bed_frame",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  1864580
+                    },
+                    {
+                        "local_path":  "assets/models/props/old_bed_frame/old_bed_frame_1k.gltf",
+                        "source_asset_id":  "old_bed_frame",
+                        "source_url":  "https://polyhaven.com/a/old_bed_frame",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  3326
+                    },
+                    {
+                        "local_path":  "assets/models/props/old_bed_frame/textures/old_bed_frame_arm_1k.jpg",
+                        "source_asset_id":  "old_bed_frame",
+                        "source_url":  "https://polyhaven.com/a/old_bed_frame",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  831931
+                    },
+                    {
+                        "local_path":  "assets/models/props/old_bed_frame/textures/old_bed_frame_diff_1k.jpg",
+                        "source_asset_id":  "old_bed_frame",
+                        "source_url":  "https://polyhaven.com/a/old_bed_frame",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  699001
+                    },
+                    {
+                        "local_path":  "assets/models/props/old_bed_frame/textures/old_bed_frame_nor_gl_1k.jpg",
+                        "source_asset_id":  "old_bed_frame",
+                        "source_url":  "https://polyhaven.com/a/old_bed_frame",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  642790
+                    },
+                    {
+                        "local_path":  "assets/models/props/Shelf_01/Shelf_01.bin",
+                        "source_asset_id":  "Shelf_01",
+                        "source_url":  "https://polyhaven.com/a/Shelf_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  12676
+                    },
+                    {
+                        "local_path":  "assets/models/props/Shelf_01/Shelf_01_1k.gltf",
+                        "source_asset_id":  "Shelf_01",
+                        "source_url":  "https://polyhaven.com/a/Shelf_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  2617
+                    },
+                    {
+                        "local_path":  "assets/models/props/Shelf_01/textures/Shelf_01_arm_1k.jpg",
+                        "source_asset_id":  "Shelf_01",
+                        "source_url":  "https://polyhaven.com/a/Shelf_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  205542
+                    },
+                    {
+                        "local_path":  "assets/models/props/Shelf_01/textures/Shelf_01_diff_1k.jpg",
+                        "source_asset_id":  "Shelf_01",
+                        "source_url":  "https://polyhaven.com/a/Shelf_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  153220
+                    },
+                    {
+                        "local_path":  "assets/models/props/Shelf_01/textures/Shelf_01_nor_gl_1k.jpg",
+                        "source_asset_id":  "Shelf_01",
+                        "source_url":  "https://polyhaven.com/a/Shelf_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  231393
+                    },
+                    {
+                        "local_path":  "assets/models/props/steel_frame_shelves_02/steel_frame_shelves_02.bin",
+                        "source_asset_id":  "steel_frame_shelves_02",
+                        "source_url":  "https://polyhaven.com/a/steel_frame_shelves_02",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  142344
+                    },
+                    {
+                        "local_path":  "assets/models/props/steel_frame_shelves_02/steel_frame_shelves_02_1k.gltf",
+                        "source_asset_id":  "steel_frame_shelves_02",
+                        "source_url":  "https://polyhaven.com/a/steel_frame_shelves_02",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  2775
+                    },
+                    {
+                        "local_path":  "assets/models/props/steel_frame_shelves_02/textures/steel_frame_shelves_02_arm_1k.jpg",
+                        "source_asset_id":  "steel_frame_shelves_02",
+                        "source_url":  "https://polyhaven.com/a/steel_frame_shelves_02",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  199312
+                    },
+                    {
+                        "local_path":  "assets/models/props/steel_frame_shelves_02/textures/steel_frame_shelves_02_diff_1k.jpg",
+                        "source_asset_id":  "steel_frame_shelves_02",
+                        "source_url":  "https://polyhaven.com/a/steel_frame_shelves_02",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  144386
+                    },
+                    {
+                        "local_path":  "assets/models/props/steel_frame_shelves_02/textures/steel_frame_shelves_02_nor_gl_1k.jpg",
+                        "source_asset_id":  "steel_frame_shelves_02",
+                        "source_url":  "https://polyhaven.com/a/steel_frame_shelves_02",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  51446
+                    },
+                    {
+                        "local_path":  "assets/models/props/tool_cart/textures/tool_cart_arm_1k.jpg",
+                        "source_asset_id":  "tool_cart",
+                        "source_url":  "https://polyhaven.com/a/tool_cart",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  744873
+                    },
+                    {
+                        "local_path":  "assets/models/props/tool_cart/textures/tool_cart_diff_1k.jpg",
+                        "source_asset_id":  "tool_cart",
+                        "source_url":  "https://polyhaven.com/a/tool_cart",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  711555
+                    },
+                    {
+                        "local_path":  "assets/models/props/tool_cart/textures/tool_cart_nor_gl_1k.jpg",
+                        "source_asset_id":  "tool_cart",
+                        "source_url":  "https://polyhaven.com/a/tool_cart",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  817628
+                    },
+                    {
+                        "local_path":  "assets/models/props/tool_cart/tool_cart.bin",
+                        "source_asset_id":  "tool_cart",
+                        "source_url":  "https://polyhaven.com/a/tool_cart",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  895660
+                    },
+                    {
+                        "local_path":  "assets/models/props/tool_cart/tool_cart_1k.gltf",
+                        "source_asset_id":  "tool_cart",
+                        "source_url":  "https://polyhaven.com/a/tool_cart",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  2744
+                    },
+                    {
+                        "local_path":  "assets/models/props/vintage_crutches_01/textures/vintage_crutches_01_arm_1k.jpg",
+                        "source_asset_id":  "vintage_crutches_01",
+                        "source_url":  "https://polyhaven.com/a/vintage_crutches_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  190854
+                    },
+                    {
+                        "local_path":  "assets/models/props/vintage_crutches_01/textures/vintage_crutches_01_diff_1k.jpg",
+                        "source_asset_id":  "vintage_crutches_01",
+                        "source_url":  "https://polyhaven.com/a/vintage_crutches_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  171652
+                    },
+                    {
+                        "local_path":  "assets/models/props/vintage_crutches_01/textures/vintage_crutches_01_nor_gl_1k.jpg",
+                        "source_asset_id":  "vintage_crutches_01",
+                        "source_url":  "https://polyhaven.com/a/vintage_crutches_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  151576
+                    },
+                    {
+                        "local_path":  "assets/models/props/vintage_crutches_01/vintage_crutches_01.bin",
+                        "source_asset_id":  "vintage_crutches_01",
+                        "source_url":  "https://polyhaven.com/a/vintage_crutches_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  271320
+                    },
+                    {
+                        "local_path":  "assets/models/props/vintage_crutches_01/vintage_crutches_01_1k.gltf",
+                        "source_asset_id":  "vintage_crutches_01",
+                        "source_url":  "https://polyhaven.com/a/vintage_crutches_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  4601
+                    },
+                    {
+                        "local_path":  "assets/models/props/WetFloorSign_01/textures/WetFloorSign_01_arm_1k.jpg",
+                        "source_asset_id":  "WetFloorSign_01",
+                        "source_url":  "https://polyhaven.com/a/WetFloorSign_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  126370
+                    },
+                    {
+                        "local_path":  "assets/models/props/WetFloorSign_01/textures/WetFloorSign_01_diff_1k.jpg",
+                        "source_asset_id":  "WetFloorSign_01",
+                        "source_url":  "https://polyhaven.com/a/WetFloorSign_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  39755
+                    },
+                    {
+                        "local_path":  "assets/models/props/WetFloorSign_01/textures/WetFloorSign_01_nor_gl_1k.jpg",
+                        "source_asset_id":  "WetFloorSign_01",
+                        "source_url":  "https://polyhaven.com/a/WetFloorSign_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  88138
+                    },
+                    {
+                        "local_path":  "assets/models/props/WetFloorSign_01/WetFloorSign_01.bin",
+                        "source_asset_id":  "WetFloorSign_01",
+                        "source_url":  "https://polyhaven.com/a/WetFloorSign_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  9496
+                    },
+                    {
+                        "local_path":  "assets/models/props/WetFloorSign_01/WetFloorSign_01_1k.gltf",
+                        "source_asset_id":  "WetFloorSign_01",
+                        "source_url":  "https://polyhaven.com/a/WetFloorSign_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  2688
+                    },
+                    {
+                        "local_path":  "assets/models/props/wheelchair_01/textures/wheelchair_01_arm_1k.jpg",
+                        "source_asset_id":  "wheelchair_01",
+                        "source_url":  "https://polyhaven.com/a/wheelchair_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  225508
+                    },
+                    {
+                        "local_path":  "assets/models/props/wheelchair_01/textures/wheelchair_01_diff_1k.jpg",
+                        "source_asset_id":  "wheelchair_01",
+                        "source_url":  "https://polyhaven.com/a/wheelchair_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  126137
+                    },
+                    {
+                        "local_path":  "assets/models/props/wheelchair_01/textures/wheelchair_01_nor_gl_1k.jpg",
+                        "source_asset_id":  "wheelchair_01",
+                        "source_url":  "https://polyhaven.com/a/wheelchair_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  210295
+                    },
+                    {
+                        "local_path":  "assets/models/props/wheelchair_01/wheelchair_01.bin",
+                        "source_asset_id":  "wheelchair_01",
+                        "source_url":  "https://polyhaven.com/a/wheelchair_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  1183752
+                    },
+                    {
+                        "local_path":  "assets/models/props/wheelchair_01/wheelchair_01_1k.gltf",
+                        "source_asset_id":  "wheelchair_01",
+                        "source_url":  "https://polyhaven.com/a/wheelchair_01",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  2702
+                    },
+                    {
+                        "local_path":  "assets/models/props/wooden_table_02/textures/wooden_table_02_arm_1k.jpg",
+                        "source_asset_id":  "wooden_table_02",
+                        "source_url":  "https://polyhaven.com/a/wooden_table_02",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  174545
+                    },
+                    {
+                        "local_path":  "assets/models/props/wooden_table_02/textures/wooden_table_02_diff_1k.jpg",
+                        "source_asset_id":  "wooden_table_02",
+                        "source_url":  "https://polyhaven.com/a/wooden_table_02",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  178379
+                    },
+                    {
+                        "local_path":  "assets/models/props/wooden_table_02/textures/wooden_table_02_nor_gl_1k.jpg",
+                        "source_asset_id":  "wooden_table_02",
+                        "source_url":  "https://polyhaven.com/a/wooden_table_02",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  122129
+                    },
+                    {
+                        "local_path":  "assets/models/props/wooden_table_02/wooden_table_02.bin",
+                        "source_asset_id":  "wooden_table_02",
+                        "source_url":  "https://polyhaven.com/a/wooden_table_02",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  7576
+                    },
+                    {
+                        "local_path":  "assets/models/props/wooden_table_02/wooden_table_02_1k.gltf",
+                        "source_asset_id":  "wooden_table_02",
+                        "source_url":  "https://polyhaven.com/a/wooden_table_02",
+                        "license":  "CC0",
+                        "kind":  "model",
+                        "bytes":  2687
+                    }
+                ],
+    "pre_existing_characters":  [
+                                    {
+                                        "local_path":  "assets/models/characters/michelle_raw.glb",
+                                        "source_asset_id":  "michelle_raw.glb",
+                                        "source_url":  "pre-existing (not downloaded)",
+                                        "license":  "pre-existing",
+                                        "kind":  "character",
+                                        "bytes":  3276888
+                                    },
+                                    {
+                                        "local_path":  "assets/models/characters/soldier_raw.glb",
+                                        "source_asset_id":  "soldier_raw.glb",
+                                        "source_url":  "pre-existing (not downloaded)",
+                                        "license":  "pre-existing",
+                                        "kind":  "character",
+                                        "bytes":  2160468
+                                    },
+                                    {
+                                        "local_path":  "assets/models/characters/xbot_raw.glb",
+                                        "source_asset_id":  "xbot_raw.glb",
+                                        "source_url":  "pre-existing (not downloaded)",
+                                        "license":  "pre-existing",
+                                        "kind":  "character",
+                                        "bytes":  2930032
+                                    }
+                                ]
+}

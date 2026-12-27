@@ -1,0 +1,25 @@
+# Godot cache / temporários
+.godot/
+*.tmp
+export_credentials.cfg
+
+# Builds publicados na Release do GitHub
+build/
+*.exe
+*.pck
+
+# Modelos 3D e mapas pesados (~850 MB, assets de terceiros CC0 / CC BY).
+# Ficam fora do repositório por causa do limite de tamanho do GitHub;
+# o executável completo com todos os assets está na Release.
+assets/models/*
+# Exceto o grafo de navegação gerado pelo projeto (necessário para o A*).
+!assets/models/maps/
+assets/models/maps/*
+!assets/models/maps/nav_nodes.bin
+
+# Ferramentas de diagnóstico temporárias
+tools/_diag*
+tools/_dbg*
+tools/_check*
+tools/_q*
+tools/_s3*
